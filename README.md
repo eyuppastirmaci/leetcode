@@ -2,7 +2,7 @@
 
 <!-- leetcode-progress:start -->
 <!-- leetcode-total: 4142 -->
-[![LeetCode: 115/4142 solved](https://img.shields.io/badge/LeetCode-115%2F4142-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=222222)](https://leetcode.com/problemset/)
+[![LeetCode: 116/4142 solved](https://img.shields.io/badge/LeetCode-116%2F4142-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=222222)](https://leetcode.com/problemset/)
 <!-- leetcode-progress:end -->
 
 |  #   | Title                                                                                                                                             |                                                    Solution                                                    |      Topic       |
