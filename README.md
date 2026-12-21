@@ -1,8 +1,8 @@
 #### A collection of my personal solutions to LeetCode problems
 
 <!-- leetcode-progress:start -->
-<!-- leetcode-total: 4142 -->
-[![LeetCode: 116/4142 solved](https://img.shields.io/badge/LeetCode-116%2F4142-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=222222)](https://leetcode.com/problemset/)
+<!-- leetcode-total: 4151 -->
+[![LeetCode: 116/4151 solved](https://img.shields.io/badge/LeetCode-116%2F4151-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=222222)](https://leetcode.com/problemset/)
 <!-- leetcode-progress:end -->
 
 |  #   | Title                                                                                                                                             |                                                    Solution                                                    |      Topic       |
